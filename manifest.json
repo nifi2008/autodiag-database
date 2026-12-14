@@ -1,10 +1,10 @@
 {
   "product": "AutoDiag Pro",
   "dataset_id": "autodiag-public",
-  "dataset_version": 5,
+  "dataset_version": 6,
   "schema_version": "1.0.0",
   "minimum_app_version": "0.1.0",
-  "released_at": "2026-12-14T09:38:00Z",
+  "released_at": "2026-12-14T09:44:00Z",
   "manufacturers": [
     {
       "id": "ikco",
@@ -22,7 +22,7 @@
   "files": [
     {
       "path": "manufacturers/ikco/catalog.json",
-      "sha256": "2a49da994c186164fb3ac1eac507032363ae6c0d364128155208b52109719625"
+      "sha256": "ac8fd9113fbc1764cb5037ef70a59071156cbe5405a5f954fe8ba81f5d212787"
     },
     {
       "path": "manufacturers/saipa/catalog.json",
@@ -30,9 +30,11 @@
     }
   ],
   "notes": [
-    "Catalog and package files are integrity checked; draft technical content is publicly readable but not approved for general repair decisions until variant-specific review is complete.",
-    "EF7 DTC rows were transcribed from the cited EF7 management-system manual; malformed/ambiguous source rows were excluded.",
-    "TU5-JP4 package is a sourced starter reference for Peugeot 206/207 and does not include unsupported DTC or parameter values.",
-    "The app-update metadata SHA-256 must match the exact signed APK checksum before a public app update is announced."
+    "All catalog and package records currently remain draft pending vehicle/ECU variant verification.",
+    "TU5-JP4: manufacturer repair manual for Peugeot 206/207; ECU and electrical references only for matching documented configuration.",
+    "EF7: national engine management guide; EF7 system DTC and sensor data are not guaranteed across every model year or ECU calibration.",
+    "XU7: SSAT EMS package applies only to SSAT K6S.01 system; do not apply its pinout/specifications to Bosch or Siemens EMS.",
+    "XU7P: only mechanical repair guide source located; no electronic diagnostics data invented.",
+    "App update metadata SHA-256 must match the exact signed APK checksum before a public app update."
   ]
 }

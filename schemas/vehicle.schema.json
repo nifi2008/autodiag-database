@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/vehicle.schema.json",
+  "title": "AutoDiag Vehicle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "manufacturer_id", "name_fa", "status"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9_-]+$"},
+    "manufacturer_id": {"type": "string"},
+    "name_fa": {"type": "string", "minLength": 1},
+    "name_en": {"type": "string"},
+    "model_year_from": {"type": ["integer", "null"]},
+    "model_year_to": {"type": ["integer", "null"]},
+    "engine_ids": {"type": "array", "items": {"type": "string"}},
+    "ecu_ids": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["draft", "verified", "deprecated"]},
+    "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["label", "kind"],
+      "properties": {
+        "label": {"type": "string"},
+        "url": {"type": "string"},
+        "kind": {"enum": ["manufacturer", "service_manual", "technical_bulletin", "expert_verified", "other"]},
+        "accessed_at": {"type": "string", "format": "date"}
+      },
+      "additionalProperties": false
+    }
+  }
+}

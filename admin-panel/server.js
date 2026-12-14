@@ -131,6 +131,7 @@ app.get("/auth/callback", async (req, res) => {
     const octokit = api(tokenJson.access_token);
     const { data: user } = await octokit.rest.users.getAuthenticated();
     if (!ADMINS.has(user.login.toLowerCase())) return res.status(403).send("این حساب اجازه مدیریت ندارد.");
+    await new Promise((resolve, reject) => req.session.regenerate(err => err ? reject(err) : resolve()));
     req.session.githubToken = tokenJson.access_token;
     req.session.githubLogin = user.login;
     req.session.csrfToken = crypto.randomBytes(32).toString("hex");
@@ -193,6 +194,22 @@ app.post("/api/package/:maker/:vehicleId", requireAdmin, csrf, async (req, res) 
     vehicle.status = "verified";
     await saveCatalog(octokit, maker, catalog);
     res.json({ ok: true, package_path: packagePath, sha256: hash });
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
+
+app.get("/api/app-update", requireAdmin, async (req, res) => {
+  try { res.type("json").send(await readText(api(req.session.githubToken), "app-update.json")); }
+  catch (e) { res.status(400).json({ error: e.message }); }
+});
+app.put("/api/app-update", requireAdmin, csrf, async (req, res) => {
+  try {
+    const data = req.body;
+    if (!Number.isInteger(data.version_code) || data.version_code < 1) throw new Error("version_code باید عدد صحیح مثبت باشد");
+    if (!/^\\d+\\.\\d+\\.\\d+$/.test(data.version_name || "")) throw new Error("version_name معتبر نیست");
+    if (!String(data.apk_url || "").startsWith("https://")) throw new Error("لینک APK باید HTTPS باشد");
+    if (!/^[a-f0-9]{64}$/i.test(data.sha256 || "")) throw new Error("SHA-256 فایل APK باید دقیقاً ۶۴ رقم هگزادسیمال باشد");
+    await writeText(api(req.session.githubToken), "app-update.json", JSON.stringify(data, null, 2) + "\\n", "Update Android app release metadata");
+    res.json({ ok: true, message: "اطلاعات نسخه جدید ذخیره شد." });
   } catch (e) { res.status(400).json({ error: e.message }); }
 });
 app.get("/health", (_req, res) => res.json({ ok: true }));

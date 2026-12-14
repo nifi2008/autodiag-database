@@ -113,7 +113,7 @@ app.get("/auth/login", (req, res) => {
   const u = new URL("https://github.com/login/oauth/authorize");
   u.searchParams.set("client_id", process.env.GITHUB_OAUTH_CLIENT_ID);
   u.searchParams.set("redirect_uri", BASE_URL + "/auth/callback");
-  u.searchParams.set("scope", "repo read:user");
+  u.searchParams.set("scope", "public_repo read:user");
   u.searchParams.set("state", state);
   res.redirect(u.toString());
 });

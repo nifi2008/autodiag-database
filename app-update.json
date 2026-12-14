@@ -1,0 +1,8 @@
+{
+  "version_code": 3,
+  "version_name": "0.3.0",
+  "apk_url": "https://github.com/nifi2008/autodiag-android/releases/latest/download/AutoDiagPro.apk",
+  "sha256": "PENDING_SIGNED_RELEASE",
+  "changelog_fa": "زیرساخت دانلود بسته خودروها، ذخیره آفلاین و بروزرسانی برنامه.",
+  "mandatory": false
+}

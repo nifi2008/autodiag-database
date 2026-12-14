@@ -1,0 +1,30 @@
+name: Validate admin panel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "admin-panel/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "admin-panel/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Validate JavaScript syntax
+        run: |
+          node --check admin-panel/server.js
+          node --check admin-panel/public/admin.js
+      - name: Validate package metadata
+        run: node -e "const p=require('./admin-panel/package.json'); if(!p.dependencies || !p.scripts.start) process.exit(1)"

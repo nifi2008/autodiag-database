@@ -1,7 +1,7 @@
 {
   "manufacturer_id": "ikco",
   "name_fa": "ایران‌خودرو",
-  "catalog_version": 4,
+  "catalog_version": 5,
   "vehicles": [
     {
       "id": "peugeot-206",
@@ -94,17 +94,18 @@
         "SAGEM-S2000-10",
         "SAGEM-S2000-10LC",
         "BOSCH-ME7.4.4",
-        "BOSCH-MP7.3"
+        "BOSCH-MP7.3",
+        "SSAT-K6S.01"
       ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
       "image_alt_fa": null,
-      "package_path": null,
-      "package_sha256": null,
-      "package_version": null,
-      "package_size_bytes": null,
-      "short_description_fa": "خانواده پارس با مستندات موتور XU7/XU7P و سامانه‌های مدیریت موتور؛ نوع ECU وابسته به موتور، تیپ و سال تولید است.",
+      "package_path": "manufacturers/ikco/packages/xu7-ssat-pars.json",
+      "package_sha256": "27cd98d9501a616884687729fa55f431a7c2c0f4ca4ce8533d86ab28d158a4ac",
+      "package_version": 1,
+      "package_size_bytes": 9701,
+      "short_description_fa": "خانواده پارس با مستندات موتور XU7/XU7P و سامانه‌های مدیریت موتور؛ نوع ECU وابسته به موتور، تیپ و سال تولید است. بسته الکتریکال XU7 فقط برای نسخه مجهز به SSAT EMS ثبت شده است.",
       "status": "draft",
       "sources": [
         {
@@ -145,17 +146,18 @@
         "SAGEM-S2000-10LC",
         "SIEMENS",
         "BOSCH-ME7.4.9PT-Immo",
-        "BOSCH-ME7.4.9NG"
+        "BOSCH-ME7.4.9NG",
+        "SSAT-K6S.01"
       ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
       "image_alt_fa": null,
-      "package_path": "manufacturers/ikco/packages/samand.json",
-      "package_sha256": "a0ca32758b3bd689ef7b1bd00d946a42188323d7e85526c0f1ab3552fc497ab4",
+      "package_path": "manufacturers/ikco/packages/xu7-ssat-samand.json",
+      "package_sha256": "c97b1553ae31fa30980c20684dc3fee661ee2ab09041535aa4d3bf634eb5cd2c",
       "package_version": 1,
-      "package_size_bytes": 174326,
-      "short_description_fa": "سمند در نسخه‌های مختلف با موتورهای XU7 و EF7 و سامانه‌های مدیریت موتور متفاوت عرضه شده است. بسته فنی اولیه مستندشده موجود است؛ تا تطبیق تیپ/سال/ECU در حالت پیش‌نویس.",
+      "package_size_bytes": 9695,
+      "short_description_fa": "سمند در نسخه‌های مختلف با موتورهای XU7 و EF7 و سامانه‌های مدیریت موتور متفاوت عرضه شده است. بسته فنی اولیه مستندشده موجود است؛ تا تطبیق تیپ/سال/ECU در حالت پیش‌نویس. بسته الکتریکال XU7 فقط برای نسخه مجهز به SSAT EMS ثبت شده است.",
       "status": "draft",
       "sources": [
         {
@@ -273,5 +275,5 @@
   "parameter_files": [],
   "sensor_files": [],
   "wiring_files": [],
-  "notice_fa": "چهار بسته اولیه فنی برای TU5-JP4 پژو ۲۰۶/۲۰۷ و سامانه مدیریت موتور EF7 سمند/دنا ثبت شده‌اند. این بسته‌ها در وضعیت draft هستند؛ داده‌های EF7 به خانواده سامانه مدیریت موتور ملی و نسخه مستندشده محدود است و برای همه تیپ‌ها/سال‌ها تضمین انطباق ندارد. کاتالوگ تا تکمیل منابع معتبر XU7/XU7P و تطبیق نسخه‌ها عمومیِ تأییدشده نیست."
+  "notice_fa": "شش خودرو در کاتالوگ‌اند. بسته‌های TU5-JP4 برای ۲۰۶/۲۰۷، EF7 برای خانواده مدیریت موتور EF7 در سمند/دنا، و XU7-SSAT برای پارس/سمند ثبت شده‌اند. هیچ‌یک به همه تیپ‌ها و سال‌ها تعمیم داده نمی‌شوند. اطلاعات XU7P فعلاً به مستندات مکانیکی محدود است؛ برای سورن و سایر EMSها هنوز بسته تأییدشده نداریم. همه رکوردها draft هستند تا بازبینی تیپ/سال/شماره ECU انجام شود."
 }

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>AutoDiag Pro | مدیریت دیتابیس</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121e30;--panel2:#17263a;--line:#263a52;--cyan:#38bdf8;--teal:#2dd4bf;--text:#edf5ff;--muted:#9bb0c8;--orange:#fbbf24}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#123b55 0,transparent 35%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+main{max-width:1180px;margin:auto;padding:26px 18px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px}.brand{display:flex;gap:13px;align-items:center}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(145deg,#38bdf8,#0f766e);display:grid;place-items:center;font-size:23px;font-weight:bold;color:#04111c;box-shadow:0 10px 35px #0ea5e955}h1{font-size:21px;margin:0 0 5px}.sub{color:var(--muted);font-size:12px}.pill{border:1px solid #1e7493;color:#7dd3fc;background:#0c3042;padding:8px 12px;border-radius:99px;font-size:12px;white-space:nowrap}
+.hero{background:linear-gradient(120deg,#13283e,#102b38);border:1px solid #28506a;border-radius:22px;padding:24px;margin-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:20px}.hero h2{margin:0 0 9px;font-size:20px}.hero p{margin:0;color:#b5c8da;line-height:1.9;font-size:13px;max-width:670px}.hero-mark{font-size:48px;opacity:.8}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.stat,.card{background:linear-gradient(160deg,#152338,#101a2a);border:1px solid var(--line);border-radius:16px;padding:17px}.stat span{color:var(--muted);font-size:12px}.stat strong{display:block;font-size:25px;margin-top:8px;color:#7dd3fc}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:26px 0 12px}.section-head h3{margin:0;font-size:16px}.actions{display:flex;gap:8px;flex-wrap:wrap}
+button,.btn{font:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #28769a;border-radius:10px;padding:10px 13px;background:#075985;color:#f0f9ff;cursor:pointer;font-size:12px;font-weight:bold}
+button:hover,.btn:hover{filter:brightness(1.15)}.secondary{background:#1b2b40;border-color:#354b65;color:#d9e8f8}.outline{background:transparent;border-color:#3a5977;color:#bfe8ff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.maker{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.maker h4{margin:0;font-size:15px}.count{font-size:11px;color:#8ce5d8;background:#123b3b;border:1px solid #1d6661;border-radius:99px;padding:5px 9px}
+.vehicle-list{display:grid;gap:8px}.vehicle{background:#0d1929;border:1px solid #253951;border-radius:11px;padding:11px;display:flex;justify-content:space-between;align-items:center;gap:10px}.vehicle b{font-size:13px}.vehicle small{display:block;color:var(--muted);margin-top:5px;font-size:11px}.empty{color:var(--muted);font-size:12px;padding:15px;background:#0d1929;border-radius:10px;line-height:1.8}
+.guide{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.guide article{background:#0d1929;border:1px solid #263a52;border-radius:13px;padding:15px}.guide h4{margin:0 0 8px;font-size:13px}.guide p{color:var(--muted);font-size:11px;line-height:1.9;margin:0 0 12px}
+.notice{border:1px solid #7c5a19;background:#302712;color:#f9df9c;border-radius:13px;padding:14px;font-size:12px;line-height:1.9;margin-top:18px}
+.footer{color:#71869d;text-align:center;font-size:11px;margin-top:30px}
+#status{color:var(--muted);font-size:11px;margin-top:12px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.guide{grid-template-columns:1fr}.hero-mark{display:none}.top{align-items:flex-start;flex-direction:column}.hero{padding:18px}}
+</style></head>
+<body><main>
+<header class="top"><div class="brand"><div class="logo">AD</div><div><h1>AutoDiag Pro</h1><div class="sub">مرکز مدیریت بانک اطلاعات تعمیراتی خودرو</div></div></div><div class="pill">● داشبورد دیتابیس</div></header>
+<section class="hero"><div><h2>مدیریت هوشمند اطلاعات خودروها</h2><p>وضعیت کاتالوگ‌های ایران‌خودرو و سایپا را مشاهده کن، فایل‌های فنی را به مخزن اضافه کن و با ابزارهای GitHub تغییرات را منتشر کن. اطلاعات فنی تا زمان داشتن منبع معتبر، پیش‌نویس باقی می‌مانند.</p></div><div class="hero-mark">⚙</div></section>
+<section class="stats">
+<div class="stat"><span>مجموع خودروها</span><strong id="total">—</strong></div>
+<div class="stat"><span>تأییدشده</span><strong id="verified">—</strong></div>
+<div class="stat"><span>پیش‌نویس</span><strong id="draft">—</strong></div>
+<div class="stat"><span>نسخه دیتاست</span><strong id="version">—</strong></div>
+</section>
+<div class="section-head"><h3>کاتالوگ خودروسازها</h3><div class="actions"><button class="secondary" id="refresh">↻ بروزرسانی</button><a class="btn outline" href="https://github.com/nifi2008/autodiag-database" target="_blank" rel="noopener">مشاهده مخزن ↗</a></div></div>
+<section class="grid">
+<article class="card"><div class="maker"><h4>🚘 ایران‌خودرو</h4><span class="count" id="ikco-count">—</span></div><div class="vehicle-list" id="ikco-list"><div class="empty">در حال دریافت اطلاعات…</div></div><div class="actions" style="margin-top:13px"><a class="btn" href="https://github.com/nifi2008/autodiag-database/edit/main/manufacturers/ikco/catalog.json" target="_blank" rel="noopener">ویرایش کاتالوگ</a><a class="btn secondary" href="https://github.com/nifi2008/autodiag-database/upload/main/manufacturers/ikco" target="_blank" rel="noopener">آپلود فایل</a></div></article>
+<article class="card"><div class="maker"><h4>🚗 سایپا</h4><span class="count" id="saipa-count">—</span></div><div class="vehicle-list" id="saipa-list"><div class="empty">در حال دریافت اطلاعات…</div></div><div class="actions" style="margin-top:13px"><a class="btn" href="https://github.com/nifi2008/autodiag-database/edit/main/manufacturers/saipa/catalog.json" target="_blank" rel="noopener">ویرایش کاتالوگ</a><a class="btn secondary" href="https://github.com/nifi2008/autodiag-database/upload/main/manufacturers/saipa" target="_blank" rel="noopener">آپلود فایل</a></div></article>
+</section>
+<div class="section-head"><h3>ابزارهای مدیریتی</h3></div>
+<section class="guide">
+<article><h4>＋ افزودن خودرو</h4><p>فایل کاتالوگ خودروساز را باز کن، یک رکورد جدید با شناسه یکتا اضافه کن و ابتدا status را روی draft قرار بده.</p><a class="btn" href="https://github.com/nifi2008/autodiag-database/edit/main/manufacturers/ikco/catalog.json" target="_blank" rel="noopener">افزودن به ایران‌خودرو</a></article>
+<article><h4>▧ تصاویر و فایل‌های فنی</h4><p>تصویر خودرو یا مستندات مجاز را در پوشه assets خودروساز بارگذاری کن. سپس مسیر و SHA-256 را در کاتالوگ یا بسته ثبت کن.</p><a class="btn secondary" href="https://github.com/nifi2008/autodiag-database/tree/main/manufacturers" target="_blank" rel="noopener">مشاهده پوشه‌ها</a></article>
+<article><h4>⬆ بروزرسانی اپلیکیشن</h4><p>برای انتشار APK امضاشده، لینک دانلود، version code و SHA-256 دقیق را در فایل app-update.json ثبت کن.</p><a class="btn secondary" href="https://github.com/nifi2008/autodiag-database/edit/main/app-update.json" target="_blank" rel="noopener">ویرایش نسخه اپ</a></article>
+</section>
+<div class="section-head"><h3>کنترل کیفیت و انتشار</h3></div>
+<section class="card"><p class="sub" style="line-height:2">بعد از هر تغییر، GitHub Actions فایل‌های JSON را بررسی می‌کند. نتیجه بررسی را از بخش Actions ببین. فقط داده‌های دارای منبع معتبر و وضعیت تأییدشده باید در نسخه عمومی اپ منتشر شوند.</p><div class="actions"><a class="btn" href="https://github.com/nifi2008/autodiag-database/actions/workflows/validate-json.yml" target="_blank" rel="noopener">بررسی صحت JSON</a><a class="btn secondary" href="https://github.com/nifi2008/autodiag-database/actions" target="_blank" rel="noopener">مشاهده همه اجراها</a><a class="btn outline" href="https://github.com/nifi2008/autodiag-database/blob/main/manifest.json" target="_blank" rel="noopener">مشاهده Manifest</a></div><div id="status">آماده دریافت اطلاعات مخزن…</div></section>
+<div class="notice">نکته امنیتی: این داشبورد عمومی است و نقش آن نمایش وضعیت و هدایت به ابزارهای GitHub است. برای ذخیره تغییرات، GitHub ورود مدیر و سطح دسترسی مخزن را کنترل می‌کند. هیچ توکن یا رمز عبوری در این صفحه ذخیره نمی‌شود.</div>
+<div class="footer">AutoDiag Pro · Database Control Center · GitHub Pages</div>
+</main>
+<script>
+const RAW='https://raw.githubusercontent.com/nifi2008/autodiag-database/main/';
+const $=id=>document.getElementById(id);
+async function get(path){const r=await fetch(RAW+path+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('دریافت '+path+' ناموفق بود');return r.json()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderMaker(id,data){const vehicles=Array.isArray(data.vehicles)?data.vehicles:[];$ (id+'-count').textContent=vehicles.length+' خودرو';$(id+'-list').innerHTML=vehicles.length?vehicles.map(v=>'<div class="vehicle"><div><b>'+esc(v.name_fa||v.id)+'</b><small>'+esc(v.name_en||'')+' · '+esc(v.id)+'</small></div><span class="count">'+(v.status==='verified'?'تأییدشده':'پیش‌نویس')+'</span></div>').join(''):'<div class="empty">هنوز خودرویی ثبت نشده است. برای شروع از دکمه ویرایش کاتالوگ استفاده کن.</div>';return {total:vehicles.length,verified:vehicles.filter(v=>v.status==='verified').length,draft:vehicles.filter(v=>v.status!=='verified').length}}
+async function load(){ $('status').textContent='در حال دریافت اطلاعات از GitHub…';try{const [ikco,saipa,manifest]=await Promise.all([get('manufacturers/ikco/catalog.json'),get('manufacturers/saipa/catalog.json'),get('manifest.json')]);const a=renderMaker('ikco',ikco),b=renderMaker('saipa',saipa);$('total').textContent=a.total+b.total;$('verified').textContent=a.verified+b.verified;$('draft').textContent=a.draft+b.draft;$('version').textContent=manifest.dataset_version??'—';$('status').textContent='آخرین دریافت موفق بود · '+new Date().toLocaleString('fa-IR');}catch(e){$('status').textContent='خطا در دریافت اطلاعات: '+e.message+' · اتصال اینترنت را بررسی و دوباره تلاش کن.'}}
+$('refresh').addEventListener('click',load);load();
+</script></body></html>

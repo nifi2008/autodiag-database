@@ -25,6 +25,13 @@ label{display:block;color:var(--muted);font-size:12px;margin:8px 0}
 <div class="grid">
 <div class="card"><h3>افزودن تصویر خودرو</h3><label>شناسه خودرو (مطابق id در JSON)</label><input id="imageVehicle" placeholder="مثلاً samand-ef7"><label>تصویر JPG / PNG / WebP (حداکثر ۸ مگابایت)</label><input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp"><p>تصویر در مخزن ذخیره و URL آن روی رکورد خودرو ثبت می‌شود.</p><button id="uploadImage">بارگذاری تصویر</button></div>
 <div class="card"><h3>انتشار بسته اطلاعات خودرو</h3><label>شناسه خودرو</label><input id="packageVehicle" placeholder="شناسه خودرو"><label>محتوای کامل بسته JSON</label><textarea id="packageJson" style="min-height:220px" placeholder='{"vehicle_id":"...","manufacturer_id":"ikco","package_version":1,"content":{},"sources":[{"label":"...","kind":"manufacturer"}]}'></textarea><p>برای انتشار، حداقل یک منبع باید ثبت شود. هش SHA-256 سمت سرور تولید می‌شود.</p><button id="publishPackage">انتشار بسته و فعال‌سازی دانلود</button></div>
-</div></section>
+</div><div class="card"><h3>بروزرسانی APK اپلیکیشن</h3><div class="grid">
+<div><label>Version code</label><input id="appVersionCode" type="number" min="1"></div>
+<div><label>Version name</label><input id="appVersionName" placeholder="0.3.1"></div>
+<div><label>لینک HTTPS فایل APK</label><input id="appApkUrl" dir="ltr"></div>
+<div><label>SHA-256 فایل امضاشده</label><input id="appSha" dir="ltr" maxlength="64"></div>
+</div><label>توضیحات نسخه</label><textarea id="appChangelog" style="min-height:90px"></textarea>
+<label><input id="appMandatory" type="checkbox"> بروزرسانی اجباری (نصب همچنان با تأیید کاربر است)</label>
+<div class="row"><button id="loadUpdate" class="secondary">خواندن نسخه فعلی</button><button id="saveUpdate">ذخیره اطلاعات بروزرسانی</button></div></div></section>
 </main>
 <script src="/admin.js" defer></script></body></html>

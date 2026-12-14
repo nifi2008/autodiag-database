@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مدیریت AutoDiag Pro</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#151f30;--line:#26364b;--cyan:#38bdf8;--muted:#91a2b8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f8fafc;font-family:Tahoma,Arial,sans-serif}
+main{max-width:1100px;margin:auto;padding:24px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:24px}
+h1{font-size:22px;margin:0}p,.muted{color:var(--muted);font-size:13px;line-height:1.8}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+button,select,input,textarea{font:inherit;border-radius:10px;border:1px solid var(--line);padding:11px;background:#0e1929;color:white}
+button{background:#087eb5;border:0;cursor:pointer;font-weight:bold}button.secondary{background:#25364b}button:disabled{opacity:.5}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{flex:1}
+textarea{width:100%;min-height:380px;direction:ltr;text-align:left;font:13px/1.6 monospace}
+input[type=file]{max-width:100%}.hidden{display:none}.status{white-space:pre-wrap;padding:10px;border-radius:10px;background:#0e1929;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+label{display:block;color:var(--muted);font-size:12px;margin:8px 0}
+@media(max-width:600px){main{padding:14px}.top{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body><main>
+<div class="top"><div><h1>AutoDiag Pro</h1><p>پنل مدیریت بانک اطلاعات خودروها</p></div><div id="auth"><a href="/auth/login"><button>ورود مدیر با GitHub</button></a></div></div>
+<section id="workspace" class="hidden">
+<div class="card"><div class="row"><div><label>خودروساز</label><select id="maker"><option value="ikco">ایران‌خودرو</option><option value="saipa">سایپا</option></select></div><button id="load">بارگذاری کاتالوگ</button><button id="save">ذخیره و انتشار کاتالوگ</button><button id="logout" class="secondary">خروج</button></div><p>اطلاعات کاتالوگ را به‌صورت JSON ویرایش کنید. پس از ذخیره، نسخه دیتاست و هش کاتالوگ‌ها به‌روزرسانی می‌شود.</p><textarea id="catalog" spellcheck="false"></textarea><div id="status" class="status">در انتظار ورود مدیر…</div></div>
+<div class="grid">
+<div class="card"><h3>افزودن تصویر خودرو</h3><label>شناسه خودرو (مطابق id در JSON)</label><input id="imageVehicle" placeholder="مثلاً samand-ef7"><label>تصویر JPG / PNG / WebP (حداکثر ۸ مگابایت)</label><input id="imageFile" type="file" accept="image/jpeg,image/png,image/webp"><p>تصویر در مخزن ذخیره و URL آن روی رکورد خودرو ثبت می‌شود.</p><button id="uploadImage">بارگذاری تصویر</button></div>
+<div class="card"><h3>انتشار بسته اطلاعات خودرو</h3><label>شناسه خودرو</label><input id="packageVehicle" placeholder="شناسه خودرو"><label>محتوای کامل بسته JSON</label><textarea id="packageJson" style="min-height:220px" placeholder='{"vehicle_id":"...","manufacturer_id":"ikco","package_version":1,"content":{},"sources":[{"label":"...","kind":"manufacturer"}]}'></textarea><p>برای انتشار، حداقل یک منبع باید ثبت شود. هش SHA-256 سمت سرور تولید می‌شود.</p><button id="publishPackage">انتشار بسته و فعال‌سازی دانلود</button></div>
+</div></section>
+</main>
+<script src="/admin.js" defer></script></body></html>

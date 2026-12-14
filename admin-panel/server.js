@@ -102,6 +102,8 @@ async function saveCatalog(octokit, maker, catalog) {
   const ids = new Set();
   for (const v of catalog.vehicles) {
     if (!v.id || !/^[a-z0-9_-]+$/.test(v.id) || ids.has(v.id)) throw new Error("شناسه خودرو خالی یا تکراری است");
+    if (!["draft", "verified", "deprecated"].includes(v.status)) throw new Error("وضعیت خودرو معتبر نیست");
+    if (v.status === "verified" && (!String(v.package_path || "").startsWith(`manufacturers/${maker}/`) || !/^[a-f0-9]{64}$/i.test(v.package_sha256 || "") || !Number.isInteger(v.package_version))) throw new Error("خودروی تأییدشده باید بسته معتبر، نسخه و SHA-256 داشته باشد");
     ids.add(v.id);
   }
   await writeText(octokit, repoPath(maker), JSON.stringify(catalog, null, 2) + "\n", `Update ${maker} vehicle catalog`);
@@ -175,6 +177,40 @@ app.post("/api/image/:maker/:vehicleId", requireAdmin, csrf, upload.single("imag
     res.json({ ok: true, image_url: vehicle.image_url });
   } catch (e) { res.status(400).json({ error: e.message }); }
 });
+
+app.post("/api/asset/:maker/:vehicleId", requireAdmin, csrf, upload.single("asset"), async (req, res) => {
+  try {
+    const { maker, vehicleId } = req.params;
+    if (!["ikco", "saipa"].includes(maker)) throw new Error("شناسه خودروساز نامعتبر است");
+    const allowed = new Set(["application/pdf", "image/jpeg", "image/png", "image/webp"]);
+    if (!req.file || !allowed.has(req.file.mimetype)) return res.status(400).json({ error: "فقط PDF، JPG، PNG یا WebP مجاز است." });
+    const octokit = api(req.session.githubToken);
+    const catalog = JSON.parse(await readText(octokit, repoPath(maker)));
+    if (!catalog.vehicles.some(v => v.id === vehicleId)) return res.status(404).json({ error: "خودرو پیدا نشد." });
+    const originalExt = path.extname(req.file.originalname).toLowerCase();
+    const ext = req.file.mimetype === "application/pdf" ? ".pdf" : req.file.mimetype === "image/png" ? ".png" : req.file.mimetype === "image/webp" ? ".webp" : ".jpg";
+    const safeName = path.basename(req.file.originalname, originalExt).replace(/[^a-zA-Z0-9_-]/g, "-").slice(0, 60) || "attachment";
+    const fileName = safeName + ext;
+    const assetPath = `manufacturers/${maker}/assets/${vehicleId}/${fileName}`;
+    let sha;
+    try {
+      const current = await octokit.rest.repos.getContent({ owner: OWNER, repo: REPO, path: assetPath, ref: BRANCH });
+      if (!Array.isArray(current.data)) sha = current.data.sha;
+    } catch (e) { if (e.status !== 404) throw e; }
+    await octokit.rest.repos.createOrUpdateFileContents({
+      owner: OWNER, repo: REPO, path: assetPath, branch: BRANCH,
+      message: `Upload ${vehicleId} technical attachment ${fileName}`,
+      content: req.file.buffer.toString("base64"), sha
+    });
+    res.json({
+      ok: true, asset: {
+        asset_id: safeName, path: assetPath, file_name: fileName,
+        sha256: crypto.createHash("sha256").update(req.file.buffer).digest("hex"),
+        media_type: req.file.mimetype, size_bytes: req.file.size
+      }
+    });
+  } catch (e) { res.status(400).json({ error: e.message }); }
+});
 app.post("/api/package/:maker/:vehicleId", requireAdmin, csrf, async (req, res) => {
   try {
     const { maker, vehicleId } = req.params;
@@ -184,7 +220,14 @@ app.post("/api/package/:maker/:vehicleId", requireAdmin, csrf, async (req, res) 
     if (!vehicle) return res.status(404).json({ error: "خودرو پیدا نشد." });
     const pkg = req.body;
     if (pkg.vehicle_id !== vehicleId || pkg.manufacturer_id !== maker || !Number.isInteger(pkg.package_version)) throw new Error("شناسه خودرو، سازنده یا نسخه بسته نادرست است");
+    if (!pkg.content || typeof pkg.content !== "object") throw new Error("بخش content بسته باید یک شیء JSON باشد");
     if (!Array.isArray(pkg.sources) || pkg.sources.length === 0) throw new Error("برای انتشار بسته، حداقل یک منبع باید ثبت شود");
+    const allowedKinds = new Set(["manufacturer", "service_manual", "technical_bulletin", "expert_verified", "other"]);
+    if (pkg.sources.some(source => !source.label || !allowedKinds.has(source.kind))) throw new Error("منبع بسته باید عنوان و نوع معتبر داشته باشد");
+    if (!Array.isArray(pkg.assets)) pkg.assets = [];
+    for (const asset of pkg.assets) {
+      if (!String(asset.path || "").startsWith(`manufacturers/${maker}/`) || !/^[a-f0-9]{64}$/i.test(asset.sha256 || "") || !/^[a-zA-Z0-9._-]{1,120}$/.test(asset.file_name || "")) throw new Error("اطلاعات یکی از فایل‌های ضمیمه معتبر نیست");
+    }
     const packagePath = `manufacturers/${maker}/packages/${vehicleId}-v${pkg.package_version}.json`;
     const packageText = JSON.stringify(pkg, null, 2) + "\n";
     const hash = crypto.createHash("sha256").update(packageText, "utf8").digest("hex");

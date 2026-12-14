@@ -16,7 +16,7 @@ Never place a GitHub token or OAuth client secret in browser JavaScript. Tokens 
 1. Copy `.env.example` to `.env` and fill every value.
 2. Create a GitHub OAuth App; set its callback URL exactly as above.
 3. Add only trusted GitHub usernames to `ADMIN_GITHUB_USERS`.
-4. Run `npm install express express-session connect-redis redis helmet express-rate-limit multer octokit`.
+4. Run `npm install` from the `admin-panel` directory (dependencies are declared in `package.json`).
 5. Run `npm start` behind an HTTPS reverse proxy.
 6. Open the panel, sign in with an allowlisted GitHub account.
 

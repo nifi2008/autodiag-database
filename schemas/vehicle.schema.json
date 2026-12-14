@@ -14,6 +14,13 @@
     "model_year_to": {"type": ["integer", "null"]},
     "engine_ids": {"type": "array", "items": {"type": "string"}},
     "ecu_ids": {"type": "array", "items": {"type": "string"}},
+    "image_url": {"type": ["string", "null"], "format": "uri"},
+    "image_alt_fa": {"type": ["string", "null"]},
+    "package_path": {"type": ["string", "null"], "pattern": "^manufacturers/[a-z0-9_-]+/"},
+    "package_sha256": {"type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$"},
+    "package_version": {"type": ["integer", "null"], "minimum": 1},
+    "package_size_bytes": {"type": ["integer", "null"], "minimum": 0},
+    "short_description_fa": {"type": ["string", "null"]},
     "status": {"enum": ["draft", "verified", "deprecated"]},
     "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}}
   },

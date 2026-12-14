@@ -1,10 +1,10 @@
 {
   "product": "AutoDiag Pro",
   "dataset_id": "autodiag-public",
-  "dataset_version": 3,
+  "dataset_version": 4,
   "schema_version": "1.0.0",
   "minimum_app_version": "0.1.0",
-  "released_at": "2026-12-14T09:25:00Z",
+  "released_at": "2026-12-14T09:28:00Z",
   "manufacturers": [
     {
       "id": "ikco",
@@ -22,7 +22,7 @@
   "files": [
     {
       "path": "manufacturers/ikco/catalog.json",
-      "sha256": "30747e849eab5458b29b1dec692dfccfd024d50fc9eb4d90cbaeeb6549d6a27f"
+      "sha256": "9018072dc8aa16511f45a808e5c73418db7baad2bdf87361f6fc9d54ab648f38"
     },
     {
       "path": "manufacturers/saipa/catalog.json",

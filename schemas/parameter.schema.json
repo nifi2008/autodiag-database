@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/parameter.schema.json",
+  "title": "AutoDiag Live Data Parameter",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name_fa", "unit", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "name_fa": {"type": "string"},
+    "name_en": {"type": "string"},
+    "unit": {"type": "string"},
+    "description_fa": {"type": "string"},
+    "normal_range": {
+      "type": ["object", "null"],
+      "properties": {
+        "min": {"type": ["number", "null"]},
+        "max": {"type": ["number", "null"]},
+        "conditions": {"type": "string"}
+      },
+      "required": ["conditions"],
+      "additionalProperties": false
+    },
+    "applicability": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["draft", "verified", "deprecated"]},
+    "sources": {"type": "array", "items": {"type": "string"}}
+  }
+}

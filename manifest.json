@@ -1,10 +1,10 @@
 {
   "product": "AutoDiag Pro",
   "dataset_id": "autodiag-public",
-  "dataset_version": 1,
+  "dataset_version": 2,
   "schema_version": "1.0.0",
   "minimum_app_version": "0.1.0",
-  "released_at": "2026-12-14T00:00:00Z",
+  "released_at": "2026-12-14T09:00:00Z",
   "manufacturers": [
     {
       "id": "ikco",
@@ -22,15 +22,15 @@
   "files": [
     {
       "path": "manufacturers/ikco/catalog.json",
-      "sha256": "PENDING_GENERATION"
+      "sha256": "22b1e06ad1b4f2024c52d8fce1cdf392ecc9615d7daf76eccaa48e8efd541208"
     },
     {
       "path": "manufacturers/saipa/catalog.json",
-      "sha256": "PENDING_GENERATION"
+      "sha256": "fdfbabf31771481b2805d35b887c71a0ebb90cc64a81c736b7f784f60a1d2812"
     }
   ],
   "notes": [
-    "Initial structural release. Vehicle-specific technical records are not yet populated.",
-    "PENDING_GENERATION hashes must be replaced by the publishing pipeline before production release."
+    "Starter catalog files are integrity checked; vehicle-specific catalog records remain empty until sourced and reviewed.",
+    "The app-update metadata SHA-256 must be set to the exact signed APK checksum before a public app update is announced."
   ]
 }

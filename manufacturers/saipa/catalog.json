@@ -1,0 +1,12 @@
+{
+  "manufacturer_id": "saipa",
+  "name_fa": "سایپا",
+  "catalog_version": 1,
+  "vehicles": [],
+  "ecus": [],
+  "dtc_files": [],
+  "parameter_files": [],
+  "sensor_files": [],
+  "wiring_files": [],
+  "notice_fa": "این کاتالوگ ساختار اولیه است؛ تا زمان افزودن منابع معتبر، داده فنی تأییدشده‌ای منتشر نشده است."
+}

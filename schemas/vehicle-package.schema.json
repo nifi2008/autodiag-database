@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/vehicle-package.schema.json",
+  "title": "AutoDiag Vehicle Data Package",
+  "type": "object",
+  "required": ["vehicle_id", "manufacturer_id", "package_version", "content", "sources"],
+  "properties": {
+    "vehicle_id": {"type": "string"},
+    "manufacturer_id": {"type": "string"},
+    "package_version": {"type": "integer", "minimum": 1},
+    "released_at": {"type": "string", "format": "date-time"},
+    "content": {
+      "type": "object",
+      "properties": {
+        "dtcs": {"type": "array", "items": {"type": "object"}},
+        "ecus": {"type": "array", "items": {"type": "object"}},
+        "sensors": {"type": "array", "items": {"type": "object"}},
+        "actuators": {"type": "array", "items": {"type": "object"}},
+        "parameters": {"type": "array", "items": {"type": "object"}},
+        "wiring_diagrams": {"type": "array", "items": {"type": "object"}},
+        "repair_guides": {"type": "array", "items": {"type": "object"}}
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "kind"],
+        "properties": {
+          "label": {"type": "string"},
+          "url": {"type": "string"},
+          "kind": {"enum": ["manufacturer", "service_manual", "technical_bulletin", "expert_verified", "other"]},
+          "verification_note": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "notice_fa": {"type": "string"}
+  },
+  "additionalProperties": false
+}

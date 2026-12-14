@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/dtc.schema.json",
+  "title": "AutoDiag Diagnostic Trouble Code",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "code", "system", "title_fa", "status"],
+  "properties": {
+    "id": {"type": "string"},
+    "code": {"type": "string", "pattern": "^[PBCUN][0-9A-Fa-f]{4}$"},
+    "system": {"type": "string"},
+    "manufacturer_id": {"type": ["string", "null"]},
+    "vehicle_ids": {"type": "array", "items": {"type": "string"}},
+    "ecu_ids": {"type": "array", "items": {"type": "string"}},
+    "title_fa": {"type": "string"},
+    "description_fa": {"type": "string"},
+    "symptoms": {"type": "array", "items": {"type": "string"}},
+    "possible_causes": {"type": "array", "items": {"type": "string"}},
+    "diagnostic_steps": {"type": "array", "items": {"type": "string"}},
+    "repair_guidance": {"type": "array", "items": {"type": "string"}},
+    "severity": {"enum": ["info", "low", "medium", "high", "critical", "unknown"]},
+    "status": {"enum": ["draft", "verified", "deprecated"]},
+    "sources": {"type": "array", "items": {"type": "object", "required": ["label"], "properties": {"label": {"type": "string"}, "url": {"type": "string"}, "page": {"type": "string"}, "notes": {"type": "string"}}, "additionalProperties": false}
+  }
+}

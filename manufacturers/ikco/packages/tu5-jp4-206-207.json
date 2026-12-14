@@ -1,0 +1,145 @@
+{
+  "vehicle_id": "tu5-jp4-206-207",
+  "manufacturer_id": "ikco",
+  "package_version": 1,
+  "released_at": "2026-12-14T09:35:00Z",
+  "content": {
+    "dtcs": [],
+    "ecus": [
+      {
+        "id": "BOSCH-ME7.4.4",
+        "name": "Bosch ME7.4.4",
+        "name_fa": "بوش ME7.4.4",
+        "description_fa": "در راهنمای TU5-JP4، سیستم تزریق چندنقطه‌ای Bosch ME7.4.4 برای موتور NFU ذکر شده است.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      }
+    ],
+    "sensors": [
+      {
+        "id": "tu5-pedal",
+        "name_fa": "حسگر پدال گاز",
+        "description_fa": "در فهرست راهنمای تعمیرات TU5-JP4 برای خانواده ۲۰۶ و ۲۰۷ آمده است؛ مشخصات آزمون و پایه‌ها باید از نسخه دقیق قطعه/نقشه استخراج شود.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-knock",
+        "name_fa": "حسگر ضربه/کوبش",
+        "description_fa": "در فهرست راهنمای تعمیرات TU5-JP4 برای خانواده ۲۰۶ و ۲۰۷ آمده است؛ مشخصات آزمون و پایه‌ها باید از نسخه دقیق قطعه/نقشه استخراج شود.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-map-iat",
+        "name_fa": "حسگر فشار و دمای هوای ورودی",
+        "description_fa": "در فهرست راهنمای تعمیرات TU5-JP4 برای خانواده ۲۰۶ و ۲۰۷ آمده است؛ مشخصات آزمون و پایه‌ها باید از نسخه دقیق قطعه/نقشه استخراج شود.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-o2-up",
+        "name_fa": "حسگر اکسیژن بالادست",
+        "description_fa": "در فهرست راهنمای تعمیرات TU5-JP4 برای خانواده ۲۰۶ و ۲۰۷ آمده است؛ مشخصات آزمون و پایه‌ها باید از نسخه دقیق قطعه/نقشه استخراج شود.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-o2-down",
+        "name_fa": "حسگر اکسیژن پایین‌دست",
+        "description_fa": "در فهرست راهنمای تعمیرات TU5-JP4 برای خانواده ۲۰۶ و ۲۰۷ آمده است؛ مشخصات آزمون و پایه‌ها باید از نسخه دقیق قطعه/نقشه استخراج شود.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-ect",
+        "name_fa": "حسگر دمای مایع خنک‌کننده",
+        "description_fa": "در فهرست راهنمای تعمیرات TU5-JP4 برای خانواده ۲۰۶ و ۲۰۷ آمده است؛ مشخصات آزمون و پایه‌ها باید از نسخه دقیق قطعه/نقشه استخراج شود.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "id": "tu5-electronic-throttle",
+        "name_fa": "موتور دریچه گاز برقی",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-injectors",
+        "name_fa": "انژکتورها",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      },
+      {
+        "id": "tu5-canister",
+        "name_fa": "شیر برقی کنیستر",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      }
+    ],
+    "parameters": [],
+    "wiring_diagrams": [
+      {
+        "id": "206-mux-fuel-injection-wiring",
+        "title_fa": "نقشه برق سوخت‌رسانی و جرقه TU5JP4-NFU با Bosch ME7.4.4",
+        "description_fa": "نقشه در راهنمای برق مولتی‌پلکس ۲۰۶، بخش قدرت، فهرست صفحه ۶۷ مشخص شده است؛ این نقشه فقط برای پیکربندی منطبق قابل استفاده است.",
+        "source_url": "https://cargeek.live/docs/peugeot206-multiplex-electrical-map.pdf",
+        "source_pages": "67",
+        "status": "draft"
+      }
+    ],
+    "repair_guides": [
+      {
+        "id": "tu5jp4-manual-index",
+        "title_fa": "سرفصل‌های مستند تعمیرات مکانیکی TU5-JP4",
+        "steps_fa": [
+          "مشخصات موتور: NFU/N6A، چهار سیلندر، ۱۶ سوپاپ، حجم ۱۵۸۷ سی‌سی و تزریق چندنقطه‌ای Bosch ME7.4.4 در راهنما درج شده است.",
+          "راهنما بخش‌های سیستم هوای ورودی، سوخت‌رسانی، خنک‌کاری، جرقه، گشتاورها، تسمه تایم، سنسور اکسیژن، کویل، سنسور پدال، سنسور ضربه و MAP/IAT را پوشش می‌دهد.",
+          "برای مقادیر گشتاور، پین‌آوت و روش تست، به صفحه دقیق و نسخه موتور/خودرو مراجعه شود."
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf"
+        ]
+      }
+    ]
+  },
+  "assets": [],
+  "sources": [
+    {
+      "label": "راهنمای تعمیرات مکانیکی موتور TU5-JP4 خانواده پژو ۲۰۶ و ۲۰۷، کلید مدرک ۳۵۳۲، پاییز ۱۳۹۳",
+      "url": "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf",
+      "kind": "service_manual",
+      "verification_note": "راهنمای مکانیکی کارخانه‌ای؛ مشخصات موتور و فهرست قطعات از متن سند استخراج شده است."
+    },
+    {
+      "label": "نقشه‌های الکتریکی مولتی‌پلکس پژو ۲۰۶، راهنمای تعمیرات ایران‌خودرو/ایساکو",
+      "url": "https://cargeek.live/docs/peugeot206-multiplex-electrical-map.pdf",
+      "kind": "service_manual",
+      "verification_note": "فهرست و صفحات دیاگرام سامانه سوخت‌رسانی و جرقه TU3/TU5 بررسی شده‌اند."
+    }
+  ],
+  "notice_fa": "بسته اولیه مستندات TU5-JP4 برای خانواده ۲۰۶/۲۰۷ است. کدهای خطا و حدود پارامترها در این بسته وارد نشده‌اند، چون سند مکانیکی بررسی‌شده منبع کافی برای آن‌ها نیست. وضعیت همه داده‌ها draft است."
+}

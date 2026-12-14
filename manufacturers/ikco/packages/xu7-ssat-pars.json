@@ -1,0 +1,249 @@
+{
+  "vehicle_id": "peugeot-pars",
+  "manufacturer_id": "ikco",
+  "package_version": 1,
+  "released_at": "2026-12-14T09:42:00Z",
+  "content": {
+    "dtcs": [],
+    "ecus": [
+      {
+        "id": "SSAT-K6S.01",
+        "name": "SSAT K6S.01",
+        "name_fa": "ایسیو SSAT مدل K6S.01",
+        "description_fa": "مدل و شماره قطعه 13140000 در راهنمای ایساکو درج شده؛ تنها برای سیستم مدیریت موتور SSAT EMS_XU7.",
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      }
+    ],
+    "sensors": [
+      {
+        "id": "xu7-ssat-ect",
+        "name_fa": "سنسور دمای آب NTC دوپایه",
+        "description_fa": "پایه ۳۳ ECU زمین حسگر و پایه ۳۴ سیگنال؛ پایه ۱ سوکت GND و پایه ۲ Signal.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-tmap",
+        "name_fa": "سنسور فشار و دمای هوای ورودی TMAP",
+        "description_fa": "تغذیه ۵V؛ فشار قابل اندازه‌گیری ۱۳٫۳ تا ۱۱۶٫۷ kPa و دما -۴۰ تا ۱۳۰°C.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-tps",
+        "name_fa": "پتانسیومتر موقعیت دریچه گاز",
+        "description_fa": "ECU pins 55 ground، 56 signal، 57 supply.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-ckp",
+        "name_fa": "سنسور زاویه میل‌لنگ/دور موتور",
+        "description_fa": "ECU pins 38 positive input، 39 negative input، 20 shield.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-cmp",
+        "name_fa": "سنسور میل‌بادامک",
+        "description_fa": "ECU pins 36 ground، 37 signal.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-knock",
+        "name_fa": "سنسور ضربه/کوبش",
+        "description_fa": "ECU pins 17 shield، 18 ground، 19 signal.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-o2",
+        "name_fa": "سنسور اکسیژن",
+        "description_fa": "ECU pins 70 ground، 71 signal؛ PWM heater output pin 25.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-vss",
+        "name_fa": "سنسور سرعت خودرو",
+        "description_fa": "ECU pin 58 signal input.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      }
+    ],
+    "actuators": [
+      {
+        "id": "xu7-ssat-stepper",
+        "name_fa": "استپر موتور",
+        "description_fa": "پایه‌های 61/62 سیم‌پیچ اول و 80/81 سیم‌پیچ دوم.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-injectors",
+        "name_fa": "انژکتورهای بنزین",
+        "description_fa": "خروجی‌های انژکتورها در پایه‌های 23، 24، 42 و 43 ECU.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-canister",
+        "name_fa": "شیر برقی کنیستر",
+        "description_fa": "خروجی منفی شیر برقی کنیستر از پایه 9 ECU.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-ignition-coil",
+        "name_fa": "کویل جرقه",
+        "description_fa": "خروجی کویل ۱ برای سیلندرهای ۱ و ۴ در پایه ۴ و کویل ۲ برای سیلندرهای ۲ و ۳ در پایه ۵.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-throttle-heater",
+        "name_fa": "گرمکن دریچه گاز",
+        "description_fa": "در فهرست سامانه SSAT آمده است؛ کنترل و آزمون باید از دستورالعمل مربوطه انجام شود.",
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      }
+    ],
+    "parameters": [
+      {
+        "id": "xu7-ssat-ect-resistance",
+        "name_fa": "مقاومت حسگر دمای آب SSAT نسبت به دما",
+        "name_en": "SSAT ECT resistance vs temperature",
+        "unit": "Ω / °C",
+        "description_fa": "مقادیر اسمی منتخب: -40°C=45300Ω؛ 0°C=5800Ω؛ 20°C=2500Ω؛ 40°C=1180Ω؛ 80°C=327Ω؛ 100°C=187Ω؛ 150°C=58Ω. جدول حداقل/حداکثر در صفحات ۱۰ راهنماست.",
+        "normal_range": null,
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      },
+      {
+        "id": "xu7-ssat-tmap-pressure-voltage",
+        "name_fa": "ولتاژ خروجی حسگر فشار TMAP",
+        "name_en": "SSAT TMAP pressure output",
+        "unit": "V / kPa",
+        "description_fa": "با تغذیه ۵ ولت، ۱۳٫۳kPa≈۰٫۵V و ۱۰۶٫۷kPa≈۴٫۶V؛ نمودار راهنما در صفحه ۱۲.",
+        "normal_range": null,
+        "applicability": [
+          "XU7 + SSAT EMS only"
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      }
+    ],
+    "wiring_diagrams": [
+      {
+        "id": "xu7-ssat-ecu-81pin",
+        "title_fa": "پین‌آوت ECU نوع SSAT با سوکت فعال ۸۱ پایه",
+        "description_fa": "نقشه و جدول پایه‌ها در صفحه ۷ راهنما. پایه‌های استفاده‌نشده و موارد متن ناخوانا نباید حدس زده شوند؛ پین‌آوت فقط مختص SSAT K6S.01 است.",
+        "source_url": "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf",
+        "source_pages": "7-8",
+        "status": "draft"
+      }
+    ],
+    "repair_guides": [
+      {
+        "id": "xu7-ssat-ect-test",
+        "title_fa": "آزمون سنسور دمای آب SSAT",
+        "steps_fa": [
+          "موتور باید سرد باشد؛ هنگام باز کردن سنسور خطر سوختگی ناشی از مایع داغ وجود دارد.",
+          "سوکت دوپایه و سیم‌کشی تا ECU را بررسی کنید؛ پایه‌های ۳۳ و ۳۴ ECU به مدار حسگر مربوط‌اند.",
+          "مقاومت حسگر را در دمای معلوم اندازه بگیرید و با جدول اختصاصی SSAT در راهنما مقایسه کنید.",
+          "پس از نصب، مدار خنک‌کننده را طبق دستورالعمل هواگیری کنید."
+        ],
+        "status": "draft",
+        "sources": [
+          "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf"
+        ]
+      }
+    ]
+  },
+  "assets": [],
+  "sources": [
+    {
+      "label": "راهنمای الکتریکال سیستم مدیریت موتور SSAT EMS_XU7، ایساکو، کلید مدرک ۱۴۹۱۹، زمستان ۱۳۹۲",
+      "url": "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf",
+      "kind": "service_manual",
+      "verification_note": "سند صریحاً فقط برای خودروهای مجهز به EMS نوع SSAT روی موتور XU7 است؛ قابل تعمیم به Bosch/Siemens یا سایر EMSها نیست."
+    }
+  ],
+  "notice_fa": "این بسته فقط برای XU7 مجهز به سیستم مدیریت موتور SSAT EMS_XU7 است. سند ایساکو صریحاً هشدار می‌دهد مشخصات حسگرها و آزمون‌ها میان EMSهای Bosch، Siemens و SSAT قابل جایگزینی نیستند. کدهای DTC در این سند استخراج نشده و در این بسته حدس زده نشده‌اند."
+}

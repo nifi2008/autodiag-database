@@ -22,6 +22,22 @@
       },
       "additionalProperties": false
     },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset_id", "path", "file_name", "sha256", "media_type"],
+        "properties": {
+          "asset_id": {"type": "string"},
+          "path": {"type": "string", "pattern": "^manufacturers/"},
+          "file_name": {"type": "string", "pattern": "^[a-zA-Z0-9._-]{1,120}$"},
+          "sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+          "media_type": {"type": "string"},
+          "size_bytes": {"type": "integer", "minimum": 0}
+        },
+        "additionalProperties": false
+      }
+    },
     "sources": {
       "type": "array",
       "items": {

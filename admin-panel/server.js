@@ -208,7 +208,7 @@ app.put("/api/app-update", requireAdmin, csrf, async (req, res) => {
     if (!/^\d+\.\d+\.\d+$/.test(data.version_name || "")) throw new Error("version_name معتبر نیست");
     if (!String(data.apk_url || "").startsWith("https://")) throw new Error("لینک APK باید HTTPS باشد");
     if (!/^[a-f0-9]{64}$/i.test(data.sha256 || "")) throw new Error("SHA-256 فایل APK باید دقیقاً ۶۴ رقم هگزادسیمال باشد");
-    await writeText(api(req.session.githubToken), "app-update.json", JSON.stringify(data, null, 2) + "\\n", "Update Android app release metadata");
+    await writeText(api(req.session.githubToken), "app-update.json", JSON.stringify(data, null, 2) + "\n", "Update Android app release metadata");
     res.json({ ok: true, message: "اطلاعات نسخه جدید ذخیره شد." });
   } catch (e) { res.status(400).json({ error: e.message }); }
 });

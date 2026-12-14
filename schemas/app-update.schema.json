@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/app-update.schema.json",
+  "title": "AutoDiag Android Update Metadata",
+  "type": "object",
+  "required": ["version_code", "version_name", "apk_url", "sha256", "changelog_fa", "mandatory"],
+  "properties": {
+    "version_code": {"type": "integer", "minimum": 1},
+    "version_name": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "apk_url": {"type": "string", "format": "uri", "pattern": "^https://"},
+    "sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+    "changelog_fa": {"type": "string"},
+    "mandatory": {"type": "boolean"}
+  },
+  "additionalProperties": false
+}

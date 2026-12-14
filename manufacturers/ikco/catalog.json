@@ -1,7 +1,7 @@
 {
   "manufacturer_id": "ikco",
   "name_fa": "ایران‌خودرو",
-  "catalog_version": 2,
+  "catalog_version": 3,
   "vehicles": [
     {
       "id": "peugeot-206",
@@ -10,8 +10,18 @@
       "name_en": "Peugeot 206",
       "model_year_from": null,
       "model_year_to": null,
-      "engine_ids": [],
-      "ecu_ids": [],
+      "engine_ids": [
+        "TU3JP/K",
+        "TU5-JP4"
+      ],
+      "ecu_ids": [
+        "SAGEM-S2000-35",
+        "SAGEM-S2000-3F",
+        "SAGEM-S2000-3E",
+        "BOSCH-ME7.4.4",
+        "BOSCH-ME7.4.5",
+        "VALEO-J34"
+      ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
@@ -20,9 +30,22 @@
       "package_sha256": null,
       "package_version": null,
       "package_size_bytes": null,
-      "short_description_fa": "رکورد اولیه خودرو؛ مشخصات فنی پس از بررسی منابع معتبر تکمیل می‌شود.",
+      "short_description_fa": "خانواده ۲۰۶ با مستندات تعمیر موتور TU3 و TU5؛ نوع ECU به تیپ، سال و معماری مالتی‌پلکس وابسته است.",
       "status": "draft",
-      "sources": []
+      "sources": [
+        {
+          "label": "راهنمای تعمیرات موتور TU5-JP4 خانواده پژو ۲۰۶ و ۲۰۷، ایران‌خودرو، کلید مدرک ۳۵۳۲، پاییز ۱۳۹۳",
+          "url": "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "جدول انواع ECU محصولات ایران‌خودرو و کاربردها",
+          "url": "https://cargeek.live/docs/ISACO_Car_Maintenance_Guide.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "peugeot-207",
@@ -31,7 +54,9 @@
       "name_en": "Peugeot 207",
       "model_year_from": null,
       "model_year_to": null,
-      "engine_ids": [],
+      "engine_ids": [
+        "TU5-JP4"
+      ],
       "ecu_ids": [],
       "image_url": null,
       "image_path": null,
@@ -41,9 +66,16 @@
       "package_sha256": null,
       "package_version": null,
       "package_size_bytes": null,
-      "short_description_fa": "رکورد اولیه خودرو؛ مشخصات فنی پس از بررسی منابع معتبر تکمیل می‌شود.",
+      "short_description_fa": "راهنمای تعمیرات موتور TU5-JP4 برای خانواده پژو ۲۰۶ و ۲۰۷ موجود است؛ تطبیق ECU باید با تیپ و سال ساخت انجام شود.",
       "status": "draft",
-      "sources": []
+      "sources": [
+        {
+          "label": "راهنمای تعمیرات موتور TU5-JP4 خانواده پژو ۲۰۶ و ۲۰۷، ایران‌خودرو، کلید مدرک ۳۵۳۲، پاییز ۱۳۹۳",
+          "url": "https://cargeek.live/docs/Peugeot_206_207_TU5JP4_MechanicalServiceManual.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "peugeot-pars",
@@ -52,8 +84,18 @@
       "name_en": "Peugeot Pars",
       "model_year_from": null,
       "model_year_to": null,
-      "engine_ids": [],
-      "ecu_ids": [],
+      "engine_ids": [
+        "XU7",
+        "XU7P",
+        "TU5-JP4"
+      ],
+      "ecu_ids": [
+        "MM8P",
+        "SAGEM-S2000-10",
+        "SAGEM-S2000-10LC",
+        "BOSCH-ME7.4.4",
+        "BOSCH-MP7.3"
+      ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
@@ -62,9 +104,28 @@
       "package_sha256": null,
       "package_version": null,
       "package_size_bytes": null,
-      "short_description_fa": "رکورد اولیه خودرو؛ مشخصات فنی پس از بررسی منابع معتبر تکمیل می‌شود.",
+      "short_description_fa": "خانواده پارس با مستندات موتور XU7/XU7P و سامانه‌های مدیریت موتور؛ نوع ECU وابسته به موتور، تیپ و سال تولید است.",
       "status": "draft",
-      "sources": []
+      "sources": [
+        {
+          "label": "جدول انواع ECU محصولات ایران‌خودرو و کاربردها",
+          "url": "https://cargeek.live/docs/ISACO_Car_Maintenance_Guide.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "راهنمای تعمیرات الکتریکال سیستم مدیریت موتور SSAT EMS_XU7 برای ۴۰۵، پارس و سمند، ایساکو",
+          "url": "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "راهنمای تعمیرات موتور XU7P برای پژو پارس، سمند و ۴۰۵",
+          "url": "https://cargeek.live/docs/PARS.ENGINE_ZyZpSmj.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "samand",
@@ -73,8 +134,19 @@
       "name_en": "Samand",
       "model_year_from": null,
       "model_year_to": null,
-      "engine_ids": [],
-      "ecu_ids": [],
+      "engine_ids": [
+        "XU7",
+        "EF7",
+        "XU7P"
+      ],
+      "ecu_ids": [
+        "MM8P",
+        "SAGEM-S2000-10",
+        "SAGEM-S2000-10LC",
+        "SIEMENS",
+        "BOSCH-ME7.4.9PT-Immo",
+        "BOSCH-ME7.4.9NG"
+      ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
@@ -83,9 +155,28 @@
       "package_sha256": null,
       "package_version": null,
       "package_size_bytes": null,
-      "short_description_fa": "رکورد اولیه خودرو؛ مشخصات فنی پس از بررسی منابع معتبر تکمیل می‌شود.",
+      "short_description_fa": "سمند در نسخه‌های مختلف با موتورهای XU7 و EF7 و سامانه‌های مدیریت موتور متفاوت عرضه شده است.",
       "status": "draft",
-      "sources": []
+      "sources": [
+        {
+          "label": "جدول انواع ECU محصولات ایران‌خودرو و کاربردها",
+          "url": "https://cargeek.live/docs/ISACO_Car_Maintenance_Guide.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "راهنمای تعمیرات الکتریکال سیستم مدیریت موتور SSAT EMS_XU7 برای ۴۰۵، پارس و سمند، ایساکو",
+          "url": "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "راهنمای تعمیرات موتور XU7P برای پژو پارس، سمند و ۴۰۵",
+          "url": "https://cargeek.live/docs/PARS.ENGINE_ZyZpSmj.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "dena",
@@ -94,8 +185,14 @@
       "name_en": "Dena",
       "model_year_from": null,
       "model_year_to": null,
-      "engine_ids": [],
-      "ecu_ids": [],
+      "engine_ids": [
+        "EF7"
+      ],
+      "ecu_ids": [
+        "BOSCH-ME7.4.9PT-Immo",
+        "BOSCH-ME7.4.9NG",
+        "BOSCH-ME7.4.9NG-Immo"
+      ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
@@ -104,9 +201,22 @@
       "package_sha256": null,
       "package_version": null,
       "package_size_bytes": null,
-      "short_description_fa": "رکورد اولیه خودرو؛ مشخصات فنی پس از بررسی منابع معتبر تکمیل می‌شود.",
+      "short_description_fa": "برای دنا راهنمای تعمیرات موتور EF7 در دسترس است؛ نوع ECU به نسخه بنزینی یا دوگانه‌سوز و تجهیزات ایموبیلایزر بستگی دارد.",
       "status": "draft",
-      "sources": []
+      "sources": [
+        {
+          "label": "راهنمای تعمیرات موتور EF7 خودروی دنا",
+          "url": "https://cargeek.live/docs/IKCO_Dena_Engine_EF7_ServiceManual.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "جدول انواع ECU محصولات ایران‌خودرو و کاربردها",
+          "url": "https://cargeek.live/docs/ISACO_Car_Maintenance_Guide.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "soren",
@@ -115,8 +225,17 @@
       "name_en": "Soren",
       "model_year_from": null,
       "model_year_to": null,
-      "engine_ids": [],
-      "ecu_ids": [],
+      "engine_ids": [
+        "XU7",
+        "EF7"
+      ],
+      "ecu_ids": [
+        "SAGEM-S2000-10",
+        "SAGEM-S2000-10LC",
+        "SIEMENS",
+        "BOSCH-ME7.4.9PT-Immo",
+        "BOSCH-ME7.4.9NG"
+      ],
       "image_url": null,
       "image_path": null,
       "image_sha256": null,
@@ -125,9 +244,28 @@
       "package_sha256": null,
       "package_version": null,
       "package_size_bytes": null,
-      "short_description_fa": "رکورد اولیه خودرو؛ مشخصات فنی پس از بررسی منابع معتبر تکمیل می‌شود.",
+      "short_description_fa": "سورن در نسخه‌های مختلف با خانواده موتور XU7 و EF7 شناخته می‌شود؛ نوع ECU و مجموعه سنسورها باید بر اساس نسخه دقیق خودرو تعیین شود.",
       "status": "draft",
-      "sources": []
+      "sources": [
+        {
+          "label": "جدول انواع ECU محصولات ایران‌خودرو و کاربردها",
+          "url": "https://cargeek.live/docs/ISACO_Car_Maintenance_Guide.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "راهنمای تعمیرات الکتریکال سیستم مدیریت موتور SSAT EMS_XU7 برای ۴۰۵، پارس و سمند، ایساکو",
+          "url": "https://cargeek.live/docs/SSAT_EMS_ISACO_MANUAL.pdf",
+          "kind": "service_manual",
+          "accessed_at": "2026-12-14"
+        },
+        {
+          "label": "معرفی اجزا، سنسورها و عملگرهای موتور XU7 برای ۴۰۵، پارس، سمند و سورن",
+          "url": "https://tuningforum.ir/سیستم%20انتقال%20قدرت/1423-بررسی%20موتور%20xu7%20و%20اجزاء،%20سنسورها%20و%20عملگرهای%20آن%20-پژو۴۰۵%20،%20پارس%20،%20سمند%20،%20سورن.html",
+          "kind": "other",
+          "accessed_at": "2026-12-14"
+        }
+      ]
     }
   ],
   "ecus": [],
@@ -135,5 +273,5 @@
   "parameter_files": [],
   "sensor_files": [],
   "wiring_files": [],
-  "notice_fa": "شش رکورد اولیه خودرو در وضعیت پیش‌نویس ثبت شده‌اند. اطلاعات فنی، سال تولید، موتور، ECU، تصاویر و بسته‌های تعمیراتی تا زمان بررسی منابع معتبر تکمیل و منتشر نمی‌شوند."
+  "notice_fa": "برای شش مدل، موتورهای مستندشده و خانواده‌های ECU قابل ردیابی به منابع به رکوردها افزوده شده‌اند. این داده‌ها پیش‌نویس پژوهشی هستند؛ تطبیق نهایی ECU با تیپ/سال/کد موتور، افزودن DTC و پارامترهای اندازه‌گیری و انتشار عمومی نیازمند بررسی نسخه دقیق خودرو و منابع اصلی است. هیچ کد خطا یا مقدار استاندارد حدسی منتشر نشده است."
 }

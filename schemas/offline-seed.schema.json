@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/offline-seed.schema.json",
+  "title": "AutoDiag Offline Starter Library",
+  "type": "object",
+  "required": ["seed_version", "manufacturers", "generic_obd2_codes", "sensor_basics"],
+  "properties": {
+    "seed_version": {"type": "integer", "minimum": 1},
+    "content_notice_fa": {"type": "string"},
+    "manufacturers": {"type": "array", "items": {"type": "object", "required": ["id", "name_fa", "name_en"]}},
+    "generic_obd2_codes": {"type": "array", "items": {"type": "object", "required": ["code", "title_fa", "description_fa", "category", "caution_fa"]}},
+    "sensor_basics": {"type": "array", "items": {"type": "object", "required": ["id", "name_fa", "description_fa", "test_note_fa"]}}
+  },
+  "additionalProperties": false
+}

@@ -20,6 +20,19 @@
     "repair_guidance": {"type": "array", "items": {"type": "string"}},
     "severity": {"enum": ["info", "low", "medium", "high", "critical", "unknown"]},
     "status": {"enum": ["draft", "verified", "deprecated"]},
-    "sources": {"type": "array", "items": {"type": "object", "required": ["label"], "properties": {"label": {"type": "string"}, "url": {"type": "string"}, "page": {"type": "string"}, "notes": {"type": "string"}}, "additionalProperties": false}
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label"],
+        "properties": {
+          "label": {"type": "string"},
+          "url": {"type": "string"},
+          "page": {"type": "string"},
+          "notes": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
   }
 }

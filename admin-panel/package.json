@@ -4,5 +4,15 @@
   "private": true,
   "type": "module",
   "engines": {"node": ">=20"},
-  "scripts": {"start": "node server.js"}
+  "scripts": {"start": "node server.js"},
+  "dependencies": {
+    "connect-redis": "^8.0.2",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "express-session": "^1.18.1",
+    "helmet": "^8.0.0",
+    "multer": "^1.4.5-lts.1",
+    "octokit": "^4.1.2",
+    "redis": "^4.7.0"
+  }
 }

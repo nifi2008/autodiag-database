@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://autodiag.example/schemas/catalog.schema.json",
+  "title": "AutoDiag Manufacturer Catalog",
+  "type": "object",
+  "required": ["manufacturer_id", "name_fa", "catalog_version", "vehicles"],
+  "properties": {
+    "manufacturer_id": {"enum": ["ikco", "saipa"]},
+    "name_fa": {"type": "string", "minLength": 1},
+    "catalog_version": {"type": "integer", "minimum": 1},
+    "vehicles": {"type": "array", "items": {"$ref": "vehicle.schema.json"}},
+    "ecus": {"type": "array", "items": {"type": "object"}},
+    "dtc_files": {"type": "array", "items": {"type": "string"}},
+    "parameter_files": {"type": "array", "items": {"type": "string"}},
+    "sensor_files": {"type": "array", "items": {"type": "string"}},
+    "wiring_files": {"type": "array", "items": {"type": "string"}},
+    "notice_fa": {"type": "string"}
+  },
+  "additionalProperties": false
+}

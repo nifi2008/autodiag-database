@@ -1,3 +1,4 @@
+// Server-side only: GitHub OAuth tokens never enter browser code.
 import express from "express";
 import session from "express-session";
 import { RedisStore } from "connect-redis";

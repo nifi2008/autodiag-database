@@ -168,6 +168,8 @@ app.post("/api/image/:maker/:vehicleId", requireAdmin, csrf, upload.single("imag
     await octokit.rest.repos.createOrUpdateFileContents({ owner: OWNER, repo: REPO, path: imagePath, branch: BRANCH,
       message: `Update ${vehicleId} vehicle image`, content: req.file.buffer.toString("base64"), sha });
     vehicle.image_url = `https://raw.githubusercontent.com/${OWNER_REPO}/${BRANCH}/${imagePath}`;
+    vehicle.image_path = imagePath;
+    vehicle.image_sha256 = crypto.createHash("sha256").update(req.file.buffer).digest("hex");
     vehicle.image_alt_fa = vehicle.name_fa;
     await saveCatalog(octokit, maker, catalog);
     res.json({ ok: true, image_url: vehicle.image_url });

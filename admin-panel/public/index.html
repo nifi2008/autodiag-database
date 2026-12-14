@@ -32,6 +32,6 @@ label{display:block;color:var(--muted);font-size:12px;margin:8px 0}
 <div><label>SHA-256 فایل امضاشده</label><input id="appSha" dir="ltr" maxlength="64"></div>
 </div><label>توضیحات نسخه</label><textarea id="appChangelog" style="min-height:90px"></textarea>
 <label><input id="appMandatory" type="checkbox"> بروزرسانی اجباری (نصب همچنان با تأیید کاربر است)</label>
-<div class="row"><button id="loadUpdate" class="secondary">خواندن نسخه فعلی</button><button id="saveUpdate">ذخیره اطلاعات بروزرسانی</button></div></div></section>
+<div class="row"><button id="loadUpdate" class="secondary">خواندن نسخه فعلی</button><button id="saveUpdate">ذخیره اطلاعات بروزرسانی</button></div></div><div class="card"><h3>آپلود نقشه و فایل‌های فنی</h3><label>شناسه خودرو</label><input id="assetVehicle" placeholder="شناسه خودرو"><label>فایل PDF یا تصویر (حداکثر ۸ مگابایت)</label><input id="assetFile" type="file" accept="application/pdf,image/jpeg,image/png,image/webp"><p>پس از آپلود، مشخصات فایل و SHA-256 نمایش داده می‌شود. شیء خروجی را در آرایه assets بسته JSON قرار دهید تا اپ هنگام دانلود خودرو، فایل را نیز برای استفاده آفلاین دریافت کند.</p><button id="uploadAsset">آپلود فایل فنی</button><textarea id="assetResult" style="min-height:110px" placeholder="مشخصات فایل آپلودشده اینجا قرار می‌گیرد." readonly></textarea></div></section>
 </main>
 <script src="/admin.js" defer></script></body></html>

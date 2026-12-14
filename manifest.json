@@ -1,0 +1,36 @@
+{
+  "product": "AutoDiag Pro",
+  "dataset_id": "autodiag-public",
+  "dataset_version": 1,
+  "schema_version": "1.0.0",
+  "minimum_app_version": "0.1.0",
+  "released_at": "2026-12-14T00:00:00Z",
+  "manufacturers": [
+    {
+      "id": "ikco",
+      "name_fa": "ایران‌خودرو",
+      "name_en": "Iran Khodro",
+      "catalog": "manufacturers/ikco/catalog.json"
+    },
+    {
+      "id": "saipa",
+      "name_fa": "سایپا",
+      "name_en": "SAIPA",
+      "catalog": "manufacturers/saipa/catalog.json"
+    }
+  ],
+  "files": [
+    {
+      "path": "manufacturers/ikco/catalog.json",
+      "sha256": "PENDING_GENERATION"
+    },
+    {
+      "path": "manufacturers/saipa/catalog.json",
+      "sha256": "PENDING_GENERATION"
+    }
+  ],
+  "notes": [
+    "Initial structural release. Vehicle-specific technical records are not yet populated.",
+    "PENDING_GENERATION hashes must be replaced by the publishing pipeline before production release."
+  ]
+}

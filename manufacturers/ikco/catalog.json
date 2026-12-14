@@ -1,7 +1,7 @@
 {
   "manufacturer_id": "ikco",
   "name_fa": "ایران‌خودرو",
-  "catalog_version": 3,
+  "catalog_version": 4,
   "vehicles": [
     {
       "id": "peugeot-206",
@@ -26,11 +26,11 @@
       "image_path": null,
       "image_sha256": null,
       "image_alt_fa": null,
-      "package_path": null,
-      "package_sha256": null,
-      "package_version": null,
-      "package_size_bytes": null,
-      "short_description_fa": "خانواده ۲۰۶ با مستندات تعمیر موتور TU3 و TU5؛ نوع ECU به تیپ، سال و معماری مالتی‌پلکس وابسته است.",
+      "package_path": "manufacturers/ikco/packages/peugeot-206.json",
+      "package_sha256": "6141f5bc27f9af278da1cbbb869b1067d072f168806a24befa5b0d960fb0692d",
+      "package_version": 1,
+      "package_size_bytes": 7412,
+      "short_description_fa": "خانواده ۲۰۶ با مستندات تعمیر موتور TU3 و TU5؛ نوع ECU به تیپ، سال و معماری مالتی‌پلکس وابسته است. بسته فنی اولیه مستندشده موجود است؛ تا تطبیق تیپ/سال/ECU در حالت پیش‌نویس.",
       "status": "draft",
       "sources": [
         {
@@ -62,11 +62,11 @@
       "image_path": null,
       "image_sha256": null,
       "image_alt_fa": null,
-      "package_path": null,
-      "package_sha256": null,
-      "package_version": null,
-      "package_size_bytes": null,
-      "short_description_fa": "راهنمای تعمیرات موتور TU5-JP4 برای خانواده پژو ۲۰۶ و ۲۰۷ موجود است؛ تطبیق ECU باید با تیپ و سال ساخت انجام شود.",
+      "package_path": "manufacturers/ikco/packages/peugeot-207.json",
+      "package_sha256": "1ec2a8ba9c64fac3b1cb2abfd5b390d674bff8f23ba679bd8dd8d1cb8042f256",
+      "package_version": 1,
+      "package_size_bytes": 7412,
+      "short_description_fa": "راهنمای تعمیرات موتور TU5-JP4 برای خانواده پژو ۲۰۶ و ۲۰۷ موجود است؛ تطبیق ECU باید با تیپ و سال ساخت انجام شود. بسته فنی اولیه مستندشده موجود است؛ تا تطبیق تیپ/سال/ECU در حالت پیش‌نویس.",
       "status": "draft",
       "sources": [
         {
@@ -151,11 +151,11 @@
       "image_path": null,
       "image_sha256": null,
       "image_alt_fa": null,
-      "package_path": null,
-      "package_sha256": null,
-      "package_version": null,
-      "package_size_bytes": null,
-      "short_description_fa": "سمند در نسخه‌های مختلف با موتورهای XU7 و EF7 و سامانه‌های مدیریت موتور متفاوت عرضه شده است.",
+      "package_path": "manufacturers/ikco/packages/samand.json",
+      "package_sha256": "a0ca32758b3bd689ef7b1bd00d946a42188323d7e85526c0f1ab3552fc497ab4",
+      "package_version": 1,
+      "package_size_bytes": 174326,
+      "short_description_fa": "سمند در نسخه‌های مختلف با موتورهای XU7 و EF7 و سامانه‌های مدیریت موتور متفاوت عرضه شده است. بسته فنی اولیه مستندشده موجود است؛ تا تطبیق تیپ/سال/ECU در حالت پیش‌نویس.",
       "status": "draft",
       "sources": [
         {
@@ -197,11 +197,11 @@
       "image_path": null,
       "image_sha256": null,
       "image_alt_fa": null,
-      "package_path": null,
-      "package_sha256": null,
-      "package_version": null,
-      "package_size_bytes": null,
-      "short_description_fa": "برای دنا راهنمای تعمیرات موتور EF7 در دسترس است؛ نوع ECU به نسخه بنزینی یا دوگانه‌سوز و تجهیزات ایموبیلایزر بستگی دارد.",
+      "package_path": "manufacturers/ikco/packages/dena.json",
+      "package_sha256": "19a46805c3757546000bdb10dc78c51bb0e5542f44194c1cfb32d6706f401080",
+      "package_version": 1,
+      "package_size_bytes": 174324,
+      "short_description_fa": "برای دنا راهنمای تعمیرات موتور EF7 در دسترس است؛ نوع ECU به نسخه بنزینی یا دوگانه‌سوز و تجهیزات ایموبیلایزر بستگی دارد. بسته فنی اولیه مستندشده موجود است؛ تا تطبیق تیپ/سال/ECU در حالت پیش‌نویس.",
       "status": "draft",
       "sources": [
         {
@@ -273,5 +273,5 @@
   "parameter_files": [],
   "sensor_files": [],
   "wiring_files": [],
-  "notice_fa": "برای شش مدل، موتورهای مستندشده و خانواده‌های ECU قابل ردیابی به منابع به رکوردها افزوده شده‌اند. این داده‌ها پیش‌نویس پژوهشی هستند؛ تطبیق نهایی ECU با تیپ/سال/کد موتور، افزودن DTC و پارامترهای اندازه‌گیری و انتشار عمومی نیازمند بررسی نسخه دقیق خودرو و منابع اصلی است. هیچ کد خطا یا مقدار استاندارد حدسی منتشر نشده است."
+  "notice_fa": "چهار بسته اولیه فنی برای TU5-JP4 پژو ۲۰۶/۲۰۷ و سامانه مدیریت موتور EF7 سمند/دنا ثبت شده‌اند. این بسته‌ها در وضعیت draft هستند؛ داده‌های EF7 به خانواده سامانه مدیریت موتور ملی و نسخه مستندشده محدود است و برای همه تیپ‌ها/سال‌ها تضمین انطباق ندارد. کاتالوگ تا تکمیل منابع معتبر XU7/XU7P و تطبیق نسخه‌ها عمومیِ تأییدشده نیست."
 }
